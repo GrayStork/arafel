@@ -109,7 +109,14 @@ A single 5 kg dumbbell, held in both hands or in one. The weight leads the arcs 
 <figcaption>Practice · Swing</figcaption>
 </figure>
 
-Music: [Kuollut, Sydän (Untitled Burial)](https://untitledburial.bandcamp.com/track/sydan).
+Pendulum is a practice flow with the weight in both hands: counterweight balance in motion, in low and high positions.
+
+<figure class="rt-video">
+<video src="/video/dumbbell/rite-tec-practice-dumbbell5kg-pendulum.mp4" poster="/video/dumbbell/rite-tec-practice-dumbbell5kg-pendulum.jpg" controls playsinline preload="none"></video>
+<figcaption>Practice · Pendulum</figcaption>
+</figure>
+
+Music: [Kuollut, Sydän (Untitled Burial)](https://untitledburial.bandcamp.com/track/sydan) and [Blood Wolf, Chasm (Untitled Burial)](https://untitledburial.bandcamp.com).
 
 ### Witch house application
 
