@@ -64,7 +64,7 @@ A rod of 3 to 5 kg is held as a third point beside the two feet. It gives the st
 <figcaption>Full session · Rod work</figcaption>
 </figure>
 
-<p class="rt-shorts"><span>Shorts</span><a href="https://youtube.com/shorts/uxuN8er56OU" target="_blank" rel="noopener">Part 1 · The Axis</a><a href="https://youtube.com/shorts/HvbGrKF0Z84" target="_blank" rel="noopener">Part 2 · Steps</a><span class="soon">Part 3 · Levels</span></p>
+<p class="rt-shorts"><span>Shorts</span><a href="https://youtube.com/shorts/uxuN8er56OU" target="_blank" rel="noopener">Part 1 · The Axis</a><a href="https://youtube.com/shorts/HvbGrKF0Z84" target="_blank" rel="noopener">Part 2 · Steps</a><a href="https://youtube.com/shorts/w0d2bqV_enw" target="_blank" rel="noopener">Part 3 · Levels</a></p>
 
 Music: [art.ic, Synthethic Movements (ABSENCE)](https://absencetechno.bandcamp.com/track/synthethic-movements).
 
@@ -99,16 +99,6 @@ Music: [art.ic, Synthethic Movements (ABSENCE)](https://absencetechno.bandcamp.c
 
 A single 5 kg dumbbell, held in both hands or in one. The weight leads the arcs and swings, and the legs carry it.
 
-<figure class="rt-video">
-<video src="/video/dumbbell/rite-tec-practice-dumbbell5kg-weight.mp4" poster="/video/dumbbell/rite-tec-practice-dumbbell5kg-weight.jpg" controls playsinline preload="none"></video>
-<figcaption>Practice · Weight</figcaption>
-</figure>
-
-<figure class="rt-video">
-<video src="/video/dumbbell/rite-tec-practice-dumbbell5kg-swing.mp4" poster="/video/dumbbell/rite-tec-practice-dumbbell5kg-swing.jpg" controls playsinline preload="none"></video>
-<figcaption>Practice · Swing</figcaption>
-</figure>
-
 Pendulum is a practice flow with the weight in both hands: counterweight balance in motion, in low and high positions.
 
 <figure class="rt-video">
@@ -116,7 +106,12 @@ Pendulum is a practice flow with the weight in both hands: counterweight balance
 <figcaption>Practice · Pendulum</figcaption>
 </figure>
 
-Music: [Kuollut, Sydän (Untitled Burial)](https://untitledburial.bandcamp.com/track/sydan) and [Blood Wolf, Chasm (Untitled Burial)](https://untitledburial.bandcamp.com).
+<figure class="rt-video">
+<video src="/video/dumbbell/rite-tec-practice-dumbbell5kg-pendulum-2.mp4" poster="/video/dumbbell/rite-tec-practice-dumbbell5kg-pendulum-2.jpg" controls playsinline preload="none"></video>
+<figcaption>Practice · Pendulum II</figcaption>
+</figure>
+
+Music: [Blood Wolf, Chasm (Untitled Burial)](https://untitledburial.bandcamp.com) and [Kuollut, Sydän (Untitled Burial)](https://kuolleempi.bandcamp.com/album/sacred-carbon).
 
 ### Witch house application
 
@@ -128,8 +123,8 @@ The empty hand work, danced to witch house. The pulse slows down and the stances
 </figure>
 
 <figure class="rt-video">
-<video src="/video/witch-house/rite-tec-witch-house-2-heart.mp4" poster="/video/witch-house/rite-tec-witch-house-2-heart.jpg" controls playsinline preload="none"></video>
-<figcaption>Part 2 · Heart</figcaption>
+<video src="/video/witch-house/rite-tec-witch-house-2-bird-rite.mp4" poster="/video/witch-house/rite-tec-witch-house-2-bird-rite.jpg" controls playsinline preload="none"></video>
+<figcaption>Part 2 · Bird Rite</figcaption>
 </figure>
 
-Music: [Kuollut, Yön Ääni (Untitled Burial)](https://untitledburial.bandcamp.com/album/sacred-carbon) and [Kuollut, Sydän (Untitled Burial)](https://untitledburial.bandcamp.com/track/sydan).
+Music: [Kuollut, Yön Ääni (Untitled Burial)](https://kuolleempi.bandcamp.com/album/sacred-carbon) and [Kuollut, Savannah (Untitled Burial)](https://kuolleempi.bandcamp.com/track/savannah).
