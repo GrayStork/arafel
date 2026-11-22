@@ -10,7 +10,7 @@ const f = page.frontmatter;
 
 // Tabs are the other files in content/rite-tec, ordered by their `order`.
 // Each sits on the black Rite ground in its own variant (a design choice, so it lives here).
-const THEMES: Record<string, string> = { style: "rite", body: "rite-snake", moves: "rite-club", practice: "rite-axis", roots: "rite-love" };
+const THEMES: Record<string, string> = { about: "rite", principles: "rite-snake", moves: "rite-axis", roots: "rite-love" };
 const files = import.meta.glob<{ frontmatter: { label: string; title: string; order: number }; Content: any }>(
   "../../content/rite-tec/*.md", { eager: true },
 );
