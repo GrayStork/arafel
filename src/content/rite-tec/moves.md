@@ -30,7 +30,7 @@ Music: [Kuollut, Yön Ääni (Untitled Burial)](https://kuolleempi.bandcamp.com/
 
 ### Training
 
-Training starts with empty hands, then moves to three tools. They put weight in the hands, so every move has a mass to control. Each technique below is a series that grows as it is filmed.
+The move techniques are trained mixed with ordinary mobility, calisthenics, bodyweight and resistance work, done as cardio, as coordination and as immersion for mind and soul. The techniques start with empty hands, then move to three tools. They put weight in the hands, so every move has a mass to control. Each technique below is a series that grows as it is filmed.
 
 #### Empty hand
 
