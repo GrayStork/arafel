@@ -46,7 +46,14 @@ Nothing in the hands: the legs power the pulse and the hands project it.
 <figcaption>Part 2 · Powering the Pulse</figcaption>
 </figure>
 
-Music: [art.ic, Synthethic Movements (ABSENCE)](https://absencetechno.bandcamp.com/track/synthethic-movements).
+The methods are then improvised to a track. Five of them here: a fluid buildup, distortion, epic shifts on the peak, slow immersion in the break, and direction, where every part of the body is sent one way.
+
+<figure class="rt-video">
+<video src="/video/empty/rite-tec-techno-improvisation.mp4" poster="/video/empty/rite-tec-techno-improvisation.jpg" controls playsinline preload="none"></video>
+<figcaption>Techno Improvisation · Five methods</figcaption>
+</figure>
+
+Music: [art.ic, Synthethic Movements (ABSENCE)](https://absencetechno.bandcamp.com/track/synthethic-movements) and [Mython, Control (OPUS)](https://opusseries.bandcamp.com/track/control).
 
 #### Tools
 
