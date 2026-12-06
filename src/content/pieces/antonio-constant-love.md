@@ -2,7 +2,7 @@
 title: Antonio and his Constant Love
 year: 2013
 with: Anya
-order: 2
+order: 3
 photos:
   - { src: /pieces/antonio-constant-love/01.webp, w: 1600, h: 1060, alt: "Mime reaching away from a plaster torso in a stone hall" }
   - { src: /pieces/antonio-constant-love/02.webp, w: 1060, h: 1600, alt: "Mime carrying the plaster torso on his shoulder" }

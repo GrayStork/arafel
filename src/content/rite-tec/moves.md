@@ -28,6 +28,17 @@ Witch house is the first application. No other technique is known to be made for
 
 Music: [Kuollut, Yön Ääni (Untitled Burial)](https://kuolleempi.bandcamp.com/album/sacred-carbon) and [Kuollut, Savannah (Untitled Burial)](https://kuolleempi.bandcamp.com/track/savannah).
 
+#### Disturbed Spirits
+
+Rite Tec also goes on stage as short set pieces. Disturbed Spirits is a series of three miniatures, each a spirit with its own music: a scream, a strife, a question. Performed at Doom Gallery Experience, an exhibition by Sonja Kavitsky.
+
+<figure class="rt-video">
+<video src="/video/spirits/rite-tec-disturbed-spirits.mp4" poster="/video/spirits/rite-tec-disturbed-spirits.jpg" controls playsinline preload="none"></video>
+<figcaption>TEHVM · TRVF · BSHM</figcaption>
+</figure>
+
+Music: [Ankobo + Kaboo, First Scream](https://music.apple.com/us/album/incunabula-ep/1495395548), [FLESH, Teheran](https://fleshhorrornoisebeat.bandcamp.com/album/kokon) and [Blvck Ceiling, girl money](https://blvckceiling.bandcamp.com).
+
 ### Training
 
 The move techniques are trained mixed with ordinary mobility, calisthenics, bodyweight and resistance work, done as cardio, as coordination and as immersion for mind and soul. The techniques start with empty hands, then move to three tools. They put weight in the hands, so every move has a mass to control. Each technique below is a series that grows as it is filmed.

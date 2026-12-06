@@ -2,7 +2,7 @@
 title: My Hidden Axis
 year: 2012
 with: VJ Asya
-order: 3
+order: 4
 photos:
   - { src: /pieces/my-hidden-axis/01.webp, w: 1600, h: 1067, alt: "Dancer in a white coat inside a green projection" }
   - { src: /pieces/my-hidden-axis/02.webp, w: 1600, h: 1067, alt: "Dancer in a white coat in green light, his shadow on the screen" }
