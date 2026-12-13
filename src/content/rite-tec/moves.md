@@ -119,6 +119,13 @@ Music: [Kælan Mikla, Svört Augu](https://kaelanmikla.bandcamp.com/track/sv-rt-
 
 A 1 kg dumbbell in each hand loads both sides the same, for hand work, hits and stops on the beat.
 
+<figure class="rt-video">
+<video src="/video/dumbbell/rite-tec-practice-dumbbell2x1kg-legwork-flow.mp4" poster="/video/dumbbell/rite-tec-practice-dumbbell2x1kg-legwork-flow.jpg" controls playsinline preload="none"></video>
+<figcaption>Legwork Aerobics · Flow Handwork</figcaption>
+</figure>
+
+Music: [Sciahri & Temudo, Bruma (Sublunar)](https://sublunarrecords.bandcamp.com/album/st-saga).
+
 #### How it is trained
 
 | | |
