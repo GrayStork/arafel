@@ -8,7 +8,7 @@ Rite Tec is a dark-electronic club dance style: a combination of techniques prac
 
 It is made for dark electronic music, mostly between 120 and 140 BPM, and for dim, hazy rooms. It is still developing and keeps being tested on the floor.
 
-<p class="pg-cta__row pg-cta__row--small"><span>See what Rite Tec dance moves and practice look like</span><a class="ei-btn ei-btn--square" href="#application"><span class="ei-btn__label" data-text="Videos">Videos</span></a></p>
+<p class="pg-cta__row pg-cta__row--small"><span>See what Rite Tec dance moves and practice look like</span><a class="ei-btn ei-btn--square" href="#performance"><span class="ei-btn__label" data-text="Videos">Videos</span></a></p>
 
 ### Mind and body
 
