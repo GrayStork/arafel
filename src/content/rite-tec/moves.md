@@ -41,6 +41,28 @@ Witch house is the first application. No other technique is known to be made for
 
 Music: [Kuollut, Yön Ääni (Untitled Burial)](https://kuolleempi.bandcamp.com/album/sacred-carbon) and [Kuollut, Savannah (Untitled Burial)](https://kuolleempi.bandcamp.com/track/savannah).
 
+#### EBM
+
+EBM, electronic body music, asks for hard lines. The diagonals stay sharp, the hands work close to the face, and the face itself comes from Butoh.
+
+<figure class="rt-video">
+<video src="/video/ebm/rite-tec-ebm-application-electro-body-drama.mp4" poster="/video/ebm/rite-tec-ebm-application-electro-body-drama.jpg" controls playsinline preload="none"></video>
+<figcaption>Electro Body Drama · EBM roots and Butoh influence</figcaption>
+</figure>
+
+Music: [CK 37, Svett (Centravibe Remix)](https://ck37.bandcamp.com/track/svett-centravibe-remix).
+
+#### Electro
+
+Electro runs on a broken beat. The steps cut across it, and the frame holds steady while the hands take the syncopation.
+
+<figure class="rt-video">
+<video src="/video/electro/rite-tec-electro-application-broken-future.mp4" poster="/video/electro/rite-tec-electro-application-broken-future.jpg" controls playsinline preload="none"></video>
+<figcaption>Broken Future</figcaption>
+</figure>
+
+Music: [Umwelt, Echoes Of A Broken Future (New Flesh Records)](https://newfleshrecords.bandcamp.com/track/echoes-of-a-broken-future).
+
 ### Training
 
 The move techniques are trained mixed with ordinary mobility, calisthenics, bodyweight and resistance work, done as cardio, as coordination and as immersion for mind and soul. The techniques start with empty hands, then move to three tools. They put weight in the hands, so every move has a mass to control. Each technique below is a series that grows as it is filmed.
