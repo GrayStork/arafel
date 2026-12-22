@@ -57,8 +57,8 @@ Music: [CK 37, Svett (Centravibe Remix)](https://ck37.bandcamp.com/track/svett-c
 Electro runs on a broken beat. The steps cut across it, and the frame holds steady while the hands take the syncopation.
 
 <figure class="rt-video">
-<video src="/video/electro/rite-tec-electro-application-broken-future.mp4" poster="/video/electro/rite-tec-electro-application-broken-future.jpg" controls playsinline preload="none"></video>
-<figcaption>Broken Future</figcaption>
+<video src="/video/electro/rite-tec-electro-application-dystepia.mp4" poster="/video/electro/rite-tec-electro-application-dystepia.jpg" controls playsinline preload="none"></video>
+<figcaption>Dystepia</figcaption>
 </figure>
 
 Music: [Umwelt, Echoes Of A Broken Future (New Flesh Records)](https://newfleshrecords.bandcamp.com/track/echoes-of-a-broken-future).
